@@ -1,0 +1,4 @@
+rep_id,name,sales,commission_rate
+1,Alice,10000,0.1
+2,Bob,15000,0.08
+3,Charlie,20000,0.09
